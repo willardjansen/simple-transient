@@ -36,7 +36,7 @@ is the short list.
 ## 4. Release v0.1.0 (when happy)
 
 - [ ] Update INSTALL.md to mark which hosts were actually tested.
-- [ ] Write `RELEASE_NOTES.md` (the workflow reads it).
+- [x] Write `RELEASE_NOTES.md` (the workflow reads it).
 - [ ] `git tag v0.1.0 && git push origin v0.1.0`: Windows-only build, like Stutter.
 - [ ] Ask before making the repo public.
 
