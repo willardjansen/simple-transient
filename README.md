@@ -73,7 +73,8 @@ fetched. `TransientTest.exe --snapshot out.png` renders the editor without a hos
 ## Status
 
 Engine, detection (audio, sidechain, MIDI), bands, colour, presets and the editor are
-done, with headless checks for each. **Not yet tried in a DAW.**
+done, with headless checks for each. Tested in Cubase on
+macOS, and in Cubase, Bitwig and Ableton Live on Windows.
 
 ## Licence
 

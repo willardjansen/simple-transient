@@ -25,8 +25,8 @@ Then rescan plugins in your DAW.
 
 ### macOS
 
-The build is universal (Apple Silicon and Intel) and needs macOS 11 or later. It has not
-been tested in a DAW on macOS yet. Unzip and put `Simple Transient.vst3` in:
+The build is universal (Apple Silicon and Intel) and needs macOS 11 or later. It has
+been tested in Cubase on macOS. Unzip and put `Simple Transient.vst3` in:
 
 ```
 /Library/Audio/Plug-Ins/VST3/

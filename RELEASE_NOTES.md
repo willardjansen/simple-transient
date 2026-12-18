@@ -21,7 +21,6 @@ darker, wide ring.
 Known limits: heavy Hard or Fold drive can alias, as there is no oversampling yet. With
 Bands on and Mix below 100% there is mild phasing around the crossovers.
 
-**Windows and macOS** (universal), VST3 and CLAP. The macOS build has not been tested in a
-DAW yet. **Tested in Cubase on Windows** (audio trigger, presets and Freeze). Sidechain and
-MIDI triggering, Lookahead, Bands, Ableton Live and Bitwig should work but are untested in
-a host. See `INSTALL.md` in the download for setup and routing.
+**Windows and macOS** (universal), VST3 and CLAP.
+**Tested in Cubase on macOS, and in Cubase, Bitwig and Ableton Live on Windows.**
+Sidechain and MIDI triggering should work but have not been confirmed in a DAW. See `INSTALL.md` in the download for setup and routing.
