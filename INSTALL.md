@@ -4,7 +4,9 @@ A transient shaper that colours each stage of a hit.
 
 ---
 
-## Install (Windows)
+## Install
+
+### Windows
 
 Unzip and put `Simple Transient.vst3` in:
 
@@ -19,7 +21,34 @@ For **Bitwig** (and Reaper, Studio One and other CLAP hosts), you can use
 C:\Program Files\Common Files\CLAP\
 ```
 
-Then rescan plugins in your DAW. A macOS build is not available yet.
+Then rescan plugins in your DAW.
+
+### macOS
+
+The build is universal (Apple Silicon and Intel) and needs macOS 11 or later. It has not
+been tested in a DAW on macOS yet. Unzip and put `Simple Transient.vst3` in:
+
+```
+/Library/Audio/Plug-Ins/VST3/
+```
+
+For CLAP hosts, put `Simple Transient.clap` in:
+
+```
+/Library/Audio/Plug-Ins/CLAP/
+```
+
+To install for your user only, use the same folders under `~/Library/Audio/Plug-Ins/`.
+
+The build is not signed with a Developer ID or notarised, so macOS blocks a downloaded
+copy and your DAW may report it as broken. Clear the quarantine flag once, in Terminal:
+
+```
+xattr -dr com.apple.quarantine "/Library/Audio/Plug-Ins/VST3/Simple Transient.vst3"
+xattr -dr com.apple.quarantine "/Library/Audio/Plug-Ins/CLAP/Simple Transient.clap"
+```
+
+Then rescan plugins in your DAW.
 
 ---
 
